@@ -4,6 +4,23 @@ A fictional 340-store grocery chain with three categories (Snacks, Beverages, Br
 
 This version has three times as many SKUs as the first sample (54 to 162) and ten linked tables instead of one flat export. SKU ids and values do not match the first sample file, so treat this as a replacement.
 
+## Course materials
+
+Ten exercises follow one working day for a category manager. Attendees use the handouts in `exercises`. The guides in `facilitator_guides` hold the spoken narrative, timings and expected answers, so attendees should leave them until after the session.
+
+| Exercise | Handout | Facilitator guide |
+|---|---|---|
+| 1. Get the data into your AI assistant | [PDF](exercises/Exercise_01_Get_the_data_into_your_AI_assistant.pdf) | [PDF](facilitator_guides/Exercise_01_Facilitator_Guide_Get_the_data_into_your_AI_assistant.pdf) |
+| 2. Read the week before your first meeting | [PDF](exercises/Exercise_02_Read_the_week_before_your_first_meeting.pdf) | [PDF](facilitator_guides/Exercise_02_Facilitator_Guide_Read_the_week_before_your_first_meeting.pdf) |
+| 3. Build the range review shortlist | [PDF](exercises/Exercise_03_Build_the_range_review_shortlist.pdf) | [PDF](facilitator_guides/Exercise_03_Facilitator_Guide_Build_the_range_review_shortlist.pdf) |
+| 4. Size the supply problem | [PDF](exercises/Exercise_04_Size_the_supply_problem.pdf) | [PDF](facilitator_guides/Exercise_04_Facilitator_Guide_Size_the_supply_problem.pdf) |
+| 5. Decide which promotions still run | [PDF](exercises/Exercise_05_Decide_which_promotions_still_run.pdf) | [PDF](facilitator_guides/Exercise_05_Facilitator_Guide_Decide_which_promotions_still_run.pdf) |
+| 6. Fill the shelf and check the price | [PDF](exercises/Exercise_06_Fill_the_shelf_and_check_the_price.pdf) | [PDF](facilitator_guides/Exercise_06_Facilitator_Guide_Fill_the_shelf_and_check_the_price.pdf) |
+| 7. Write to the supplier, the stores and supply planning | [PDF](exercises/Exercise_07_Write_to_the_supplier_stores_and_supply_planning.pdf) | [PDF](facilitator_guides/Exercise_07_Facilitator_Guide_Write_to_the_supplier_stores_and_supply_planning.pdf) |
+| 8. Screen the new product submissions | [PDF](exercises/Exercise_08_Screen_the_new_product_submissions.pdf) | [PDF](facilitator_guides/Exercise_08_Facilitator_Guide_Screen_the_new_product_submissions.pdf) |
+| 9. Brief the director on one page | [PDF](exercises/Exercise_09_Brief_the_director_on_one_page.pdf) | [PDF](facilitator_guides/Exercise_09_Facilitator_Guide_Brief_the_director_on_one_page.pdf) |
+| 10. Turn the day into a repeatable skill | [PDF](exercises/Exercise_10_Turn_the_day_into_a_repeatable_skill.pdf) | [PDF](facilitator_guides/Exercise_10_Facilitator_Guide_Turn_the_day_into_a_repeatable_skill.pdf) |
+
 ## Tables
 
 | File | Rows | What it holds |
@@ -55,4 +72,4 @@ These are the rules the past decisions and submission outcomes were built on. Re
 - Weekly figures include seasonality. Beverages fall and Breakfast rises into winter, and Thanksgiving week lifts Snacks and Beverages.
 - Margin is calculated on the net price paid, so promotional weeks include any supplier funding.
 - New lines have fewer than 26 weeks of history because they only have rows from their launch week.
-- The data contains planted quality problems such as missing weeks, a blank margin, a duplicated row and a conflicting launch date. They are there so skills can be tested on stopping and flagging. The answer key is held back by the course facilitator and is not in this repository.
+- The data contains planted quality problems such as missing weeks, a blank margin, a duplicated row and a conflicting launch date. They are there so skills can be tested on stopping and flagging. The facilitator guides contain the expected answers for each exercise.
