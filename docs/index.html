@@ -95,11 +95,16 @@ h1 small{display:block;font-weight:400;font-size:.315em;line-height:1.2;letter-s
 .side h3+p{margin-top:.5rem}.side section+section{margin-top:1.8rem;padding-top:1.8rem;border-top:1px solid var(--line)}
 .side p:last-child{margin-bottom:0}
 
+.official{border-top:1px solid var(--line);padding:clamp(2.25rem,5vw,3.5rem) 0}
+.official .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:1.25rem 4rem;align-items:center}
+.official .org{font-stretch:78%;font-weight:750;font-size:clamp(1.7rem,1.3rem + 1.4vw,2.3rem);line-height:1.1;color:var(--ink);text-decoration:none;text-wrap:balance}
+.official .org:hover{color:var(--red);text-decoration:underline}
+.official p{font-size:1.15rem;line-height:1.5}.official p:last-child{margin-bottom:0}
 footer{border-top:1px solid var(--line);padding:1.8rem 0 2.5rem;color:var(--soft)}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.75rem 2rem}footer p{margin:0}
 
 @media (max-width:860px){
-  .intro,.about,.shelfband .wrap,.start{grid-template-columns:minmax(0,1fr)}
+  .intro,.about,.shelfband .wrap,.start,.official .wrap{grid-template-columns:minmax(0,1fr)}
   .line:before{left:.35rem}
   .line li{grid-template-columns:1.9rem minmax(0,1fr)}
   .node{grid-column:1;grid-row:1;margin:.2rem 0 0;justify-self:start;margin-left:-.02rem}
@@ -186,6 +191,15 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.75re
     <div class="side">
       <section><h3>Teaching a group?</h3><p>Each exercise has a <a href="https://github.com/5h15h/CatMan_AI_Course/tree/main/facilitator_guides">facilitator guide</a> with a story to read aloud, timings and discussion questions. The guides also contain the answers, so leave them closed if you are taking the course.</p></section>
       <section><h3>Ready for your own data?</h3><p>The course uses files you upload by hand. At work, the assistant can connect to your live sales, margin, stock and supplier systems. We can help set that up through our portfolio of startups and our Forward Deployment Engineers.</p></section>
+    </div>
+  </section>
+  <section class="official" aria-label="Institute for Applied AI">
+    <div class="wrap">
+      <a class="org" href="https://instituteforappliedai.com/">Institute for Applied AI</a>
+      <div>
+        <p>This course is also officially available for retailers and brands through the Institute for Applied AI.</p>
+        <p><a class="btn" href="https://instituteforappliedai.com/">Visit the Institute for Applied AI</a></p>
+      </div>
     </div>
   </section>
 </main>
