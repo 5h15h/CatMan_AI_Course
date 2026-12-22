@@ -1,0 +1,21 @@
+decision_id,review_date,sku,product_name,category,decision,reason_given,exception_noted,decided_by
+D01,2026-09-13,SKU-4121,Golden Field Hazelnut Oatmeal,Breakfast,Keep in range,Winter seasonal line with its peak from November to January; reviewed again in February,Yes,Category manager
+D02,2026-09-13,SKU-4015,Harbor and Pine Truffle Crackers,Snacks,Keep in range,Anchor line for a funded Q4 promotion already agreed with the supplier,Yes,Category manager
+D03,2026-09-13,SKU-4037,SnackWorks Smoky Pretzels,Snacks,Shortlist for delist review,"under 0.8 units/store for nine weeks, overlap over 70%",No,Category manager
+D04,2026-09-13,SKU-4039,Homestead Sour Cream Pretzels,Snacks,Shortlist for delist review,under 0.8 units/store for nine weeks,No,Category manager
+D05,2026-09-13,SKU-4042,Homestead Original Pretzels,Snacks,Shortlist for delist review,under 0.8 units/store for nine weeks,No,Category manager
+D06,2026-09-13,SKU-4047,Crunchtime Jalapeno Snack Bites,Snacks,Shortlist for delist review,margin under 18%,No,Category manager
+D07,2026-09-13,SKU-4049,Homestead Spicy Snack Bites,Snacks,Shortlist for delist review,margin under 18%,No,Category manager
+D08,2026-09-13,SKU-4001,FieldCrisp Sea Salt Chips,Snacks,Excluded from review,Launched under six months before review; under 0.8 units/store for nine weeks,No,Category manager
+D09,2026-09-13,SKU-4016,Coastal Jalapeno Crackers,Snacks,Excluded from review,"Launched under six months before review; under 0.8 units/store for nine weeks, margin under 18%",No,Category manager
+D10,2026-09-13,SKU-4018,Coastal Sea Salt Crackers,Snacks,Excluded from review,Launched under six months before review; under 0.8 units/store for nine weeks,No,Category manager
+D11,2026-09-13,SKU-4052,FieldCrisp BBQ Snack Bites,Snacks,Keep in range,No criterion met,No,Category manager
+D12,2026-09-13,SKU-4058,Blue Harbor Cranberry Soda,Beverages,Keep in range,No criterion met,No,Category manager
+D13,2026-09-13,SKU-4104,Highline Original Iced Tea and Coffee,Beverages,Keep in range,No criterion met,No,Category manager
+D14,2026-09-13,SKU-4024,SnackWorks Cheddar Mixed Nuts,Snacks,Keep in range,No criterion met,No,Category manager
+D15,2026-09-13,SKU-4030,Homestead Garlic Popcorn,Snacks,Keep in range,No criterion met,No,Category manager
+D16,2026-09-13,SKU-4013,Meridian Cheddar Crackers,Snacks,Keep in range,No criterion met,No,Category manager
+D17,2026-09-13,SKU-4125,Sunrise Almond Oatmeal,Breakfast,Keep in range,No criterion met,No,Category manager
+D18,2026-09-13,SKU-4061,Pinecrest Mocha Soda,Beverages,Keep in range,No criterion met,No,Category manager
+D19,2026-09-13,SKU-4080,Harbor and Pine Original Sparkling Water,Beverages,Keep in range,No criterion met,No,Category manager
+D20,2026-09-13,SKU-4008,Homestead Sour Cream Chips,Snacks,Shortlist for delist review,Repeated quality complaints and the supplier is reformulating the line,Yes,Category manager

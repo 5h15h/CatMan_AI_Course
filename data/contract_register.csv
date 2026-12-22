@@ -1,0 +1,11 @@
+contract_id,supplier_id,supplier,start_date,end_date,skus_covered,skus,weekly_volume_commitment_units,avg_actual_weekly_units_13wk,shortfall_penalty,auto_renew,status
+C-100,S01,Northgate Foods,2025-06-01,2026-10-31,1,SKU-4052,380,419,Shortfall charged at 8% of cost on missing units,No,Expired
+C-101,S02,Meridian Snacks Co,2025-01-01,2026-09-30,5,SKU-4006 | SKU-4007 | SKU-4021 | SKU-4048 | SKU-4051,1610,1752,Shortfall charged at 8% of cost on missing units,No,Expired
+C-102,S04,Golden Field Mills,2025-08-01,2027-03-28,1,SKU-4150,140,157,Shortfall charged at 8% of cost on missing units,Yes,Active
+C-103,S05,Riverstone Brands,2025-03-01,2027-01-28,4,SKU-4112 | SKU-4137 | SKU-4143 | SKU-4155,920,1045,Shortfall charged at 8% of cost on missing units,Yes,Active
+C-104,S06,Coastal Pantry,2025-04-01,2027-04-28,1,SKU-4040,180,196,Shortfall charged at 8% of cost on missing units,Yes,Active
+C-105,S08,Orchard Lane Juices,2025-03-01,2027-11-28,3,SKU-4086 | SKU-4088 | SKU-4094,890,868,Shortfall charged at 8% of cost on missing units,No,Active
+C-106,S09,Pinecrest Beverage Co,2025-09-01,2027-03-28,5,SKU-4061 | SKU-4066 | SKU-4071 | SKU-4095 | SKU-4102,1610,1435,Shortfall charged at 8% of cost on missing units,Yes,Active
+C-107,S11,Maple and Oak Foods,2025-06-01,2027-06-28,1,SKU-4133,690,673,Shortfall charged at 8% of cost on missing units,Yes,Active
+C-108,S13,Crunchtime Snacks,2025-03-01,2027-11-28,1,SKU-4009,230,255,Shortfall charged at 8% of cost on missing units,No,Active
+C-109,S14,Homestead Pantry,2025-10-01,2027-01-28,1,SKU-4019,240,221,Shortfall charged at 8% of cost on missing units,No,Active

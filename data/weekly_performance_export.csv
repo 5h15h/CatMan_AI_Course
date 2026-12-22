@@ -1,0 +1,163 @@
+sku,product_name,brand,private_label,category,subcategory,supplier,launch_date,stores_selling,units_this_week,units_last_week,units_4wk_avg,units_13wk_avg,units_per_store_per_week,unit_price,revenue_this_week,revenue_last_week,margin_pct,on_promo,stockout_days,weeks_of_cover,pct_overlap_with_stronger_line,under_supplier_volume_contract,contract_end_date,consecutive_weeks_below_0_8_units,weeks_of_history,price_index_vs_competitors
+SKU-4001,FieldCrisp Sea Salt Chips,FieldCrisp,No,Snacks,Chips,Northgate Foods,2026-07-15,220,162,154,149.2,148.5,0.74,4.75,769.5,731.5,30.9,No,0,2.1,0,No,,9,21,101.0
+SKU-4002,FieldCrisp Ranch Chips,FieldCrisp,No,Snacks,Chips,Northgate Foods,2018-04-27,300,270,326,306.5,334.2,0.9,4.99,1347.3,1626.74,21.8,No,0,3.1,15,No,,0,26,102.7
+SKU-4003,Harbor and Pine Jalapeno Chips,Harbor and Pine,Yes,Snacks,Chips,Crunchtime Snacks,2021-06-30,340,690,760,631.5,595.4,2.03,4.49,3098.1,3412.4,32.7,No,0,2.9,0,No,,0,25,
+SKU-4004,SnackWorks Rosemary Chips,SnackWorks,No,Snacks,Chips,Meridian Snacks Co,2025-08-05,300,639,734,637.2,597.4,2.13,3.49,2230.11,2561.66,,No,0,3.1,10,No,,0,26,94.0
+SKU-4005,FieldCrisp Smoky Chips,FieldCrisp,No,Snacks,Chips,Northgate Foods,2025-02-13,250,622,613,584.8,507.2,2.49,4.49,2792.78,2752.37,22.0,No,0,3.2,0,No,,0,26,108.5
+SKU-4006,SnackWorks Caramel Chips,SnackWorks,No,Snacks,Chips,Meridian Snacks Co,2025-08-25,250,364,317,342.5,288.7,1.46,5.49,1998.36,1740.33,25.9,No,0,2.1,10,Yes,2026-09-30,0,26,93.7
+SKU-4007,Meridian Dark Chocolate Chips,Meridian,No,Snacks,Chips,Meridian Snacks Co,2026-09-20,340,569,678,591.5,595.8,1.67,4.99,2839.31,3383.22,27.7,No,0,2.0,10,Yes,2026-09-30,0,26,
+SKU-4008,Homestead Sour Cream Chips,Homestead,No,Snacks,Chips,Homestead Pantry,2021-08-02,340,444,511,414.0,380.0,1.31,4.49,1993.56,2294.39,26.7,No,0,2.1,0,No,,0,26,94.1
+SKU-4009,Crunchtime Maple Chips,Crunchtime,No,Snacks,Chips,Crunchtime Snacks,2020-08-09,340,283,320,277.2,262.1,0.83,3.99,1129.17,1276.8,25.6,No,0,3.1,35,Yes,2027-11-28,0,25,
+SKU-4010,Coastal Dark Chocolate Crackers,Coastal,No,Snacks,Crackers,Coastal Pantry,2026-10-13,250,596,618,546.5,398.4,2.38,2.64,1573.44,1631.52,20.5,No,0,3.1,15,No,,0,8,101.1
+SKU-4011,Coastal BBQ Crackers,Coastal,No,Snacks,Crackers,Coastal Pantry,2024-11-07,340,1286,1561,1321.8,1147.6,3.78,3.8,4886.8,5931.8,35.8,No,0,1.7,15,No,,0,26,98.6
+SKU-4012,Harbor and Pine Cracked Pepper Crackers,Harbor and Pine,Yes,Snacks,Crackers,Meridian Snacks Co,2020-03-05,220,734,738,635.0,528.1,3.34,3.91,2869.94,2885.58,34.8,No,0,2.0,0,No,,0,26,98.9
+SKU-4013,Meridian Cheddar Crackers,Meridian,No,Snacks,Crackers,Meridian Snacks Co,2021-10-31,220,458,991,938.0,769.2,2.08,4.52,2070.16,4479.32,32.3,No,4,1.2,25,No,,0,26,97.8
+SKU-4014,Crunchtime Garlic Crackers,Crunchtime,No,Snacks,Crackers,Crunchtime Snacks,2019-08-11,220,888,955,890.0,734.0,4.04,2.62,2326.56,2502.1,35.5,No,0,2.9,0,No,,0,26,102.3
+SKU-4015,Harbor and Pine Truffle Crackers,Harbor and Pine,Yes,Snacks,Crackers,Crunchtime Snacks,2019-01-23,340,212,223,197.2,184.9,0.62,4.48,949.76,999.04,,No,0,2.3,15,No,,26,26,97.0
+SKU-4016,Coastal Jalapeno Crackers,Coastal,No,Snacks,Crackers,Coastal Pantry,2026-09-20,250,222,138,169.8,160.8,0.89,4.14,919.08,571.32,11.6,No,0,2.2,0,No,,0,26,97.2
+SKU-4017,Homestead Spicy Crackers,Homestead,No,Snacks,Crackers,Homestead Pantry,2018-09-14,340,748,799,869.0,791.0,2.2,2.89,2161.72,2309.11,31.8,No,0,3.1,0,No,,0,26,100.5
+SKU-4018,Coastal Sea Salt Crackers,Coastal,No,Snacks,Crackers,Coastal Pantry,2026-07-19,340,191,81,154.2,156.1,0.56,2.87,548.17,232.47,30.7,No,0,2.8,10,No,,21,21,104.0
+SKU-4019,Harbor and Pine Smoky Mixed Nuts,Harbor and Pine,Yes,Snacks,Nuts,Homestead Pantry,2026-09-20,340,253,289,252.2,221.2,0.74,8.45,2137.85,2442.05,21.8,No,0,1.2,15,Yes,2027-01-28,1,26,99.1
+SKU-4020,Harbor and Pine Garlic Mixed Nuts,Harbor and Pine,Yes,Snacks,Nuts,Meridian Snacks Co,2024-03-16,340,1182,1514,1203.5,941.8,3.48,7.99,9444.18,12096.86,36.0,No,0,3.7,0,No,,0,26,104.9
+SKU-4021,Meridian Honey Mixed Nuts,Meridian,No,Snacks,Nuts,Meridian Snacks Co,2020-08-06,340,523,303,460.5,415.0,1.54,7.99,4178.77,2420.97,30.0,No,0,3.4,0,Yes,2026-09-30,0,26,97.4
+SKU-4022,Harbor and Pine Sour Cream Mixed Nuts,Harbor and Pine,Yes,Snacks,Nuts,Crunchtime Snacks,2021-02-12,340,384,676,544.5,473.2,1.13,6.49,2492.16,4387.24,31.0,No,3,1.1,0,No,,0,26,95.6
+SKU-4023,Harbor and Pine Ranch Mixed Nuts,Harbor and Pine,Yes,Snacks,Nuts,Homestead Pantry,2018-06-18,340,921,1004,767.0,708.9,2.71,8.99,8279.79,9025.96,35.9,No,0,1.4,0,No,,0,26,
+SKU-4024,SnackWorks Cheddar Mixed Nuts,SnackWorks,No,Snacks,Nuts,Meridian Snacks Co,2019-08-31,220,232,262,275.5,208.3,1.05,7.49,1737.68,1962.38,22.2,No,0,2.2,35,No,,0,26,
+SKU-4025,Harbor and Pine Everything Mixed Nuts,Harbor and Pine,Yes,Snacks,Nuts,Crunchtime Snacks,2021-07-12,250,183,267,256.5,269.8,0.73,7.49,1370.67,1999.83,30.6,No,3,0.7,10,No,,1,26,98.0
+SKU-4026,Homestead Caramel Mixed Nuts,Homestead,No,Snacks,Nuts,Homestead Pantry,2024-09-01,180,514,229,434.0,411.1,2.86,4.49,2307.86,1028.21,33.0,No,0,4.0,0,No,,0,26,95.0
+SKU-4027,Harbor and Pine Maple Mixed Nuts,Harbor and Pine,Yes,Snacks,Nuts,Crunchtime Snacks,2025-09-27,340,1179,1123,1044.2,1131.0,3.47,6.99,8241.21,7849.77,34.8,No,0,3.7,0,No,,0,26,
+SKU-4028,Crunchtime BBQ Popcorn,Crunchtime,No,Snacks,Popcorn,Crunchtime Snacks,2020-08-16,340,1059,1249,1063.2,836.1,3.11,4.31,4564.29,5383.19,31.8,No,0,3.1,0,No,,0,26,100.0
+SKU-4029,Crunchtime Rosemary Popcorn,Crunchtime,No,Snacks,Popcorn,Crunchtime Snacks,2021-07-28,180,393,403,392.8,340.3,2.18,2.68,1053.24,1080.04,23.5,No,0,1.5,0,No,,0,26,98.2
+SKU-4030,Homestead Garlic Popcorn,Homestead,No,Snacks,Popcorn,Homestead Pantry,2019-07-18,220,429,486,441.8,357.8,1.95,3.88,1664.52,1885.68,25.8,No,0,1.9,35,No,,0,26,98.6
+SKU-4031,Crunchtime Dark Chocolate Popcorn,Crunchtime,No,Snacks,Popcorn,Crunchtime Snacks,2021-03-21,220,203,241,216.5,233.2,0.92,4.45,903.35,1072.45,19.3,No,0,3.5,0,No,,0,26,100.1
+SKU-4032,Coastal Original Popcorn,Coastal,No,Snacks,Popcorn,Coastal Pantry,2026-02-25,250,476,322,534.8,611.2,1.9,2.98,1418.48,959.56,22.5,No,3,0.7,10,No,,0,26,
+SKU-4033,SnackWorks Cheddar Popcorn,SnackWorks,No,Snacks,Popcorn,Meridian Snacks Co,2026-08-28,180,542,319,445.2,395.3,3.01,4.16,2254.72,1327.04,27.9,No,0,2.9,0,No,,0,15,97.7
+SKU-4034,Coastal Spicy Popcorn,Coastal,No,Snacks,Popcorn,Coastal Pantry,2018-09-07,340,591,653,487.5,469.8,1.74,3.77,2228.07,2461.81,35.3,No,0,1.6,0,No,,0,26,104.3
+SKU-4035,Northgate Everything Popcorn,Northgate,No,Snacks,Popcorn,Northgate Foods,2019-06-08,340,1399,1692,1425.2,1296.9,4.11,2.91,4071.09,4923.72,35.1,No,0,1.4,0,No,,0,26,93.9
+SKU-4036,Homestead Cracked Pepper Popcorn,Homestead,No,Snacks,Popcorn,Homestead Pantry,2023-05-31,220,464,259,427.8,420.8,2.11,3.03,1405.92,784.77,31.0,No,1,0.4,25,No,,0,26,104.4
+SKU-4037,SnackWorks Smoky Pretzels,SnackWorks,No,Snacks,Pretzels,Meridian Snacks Co,2026-01-23,180,51,160,121.2,119.5,0.28,4.15,211.65,664.0,19.0,No,5,1.3,72,No,,1,26,94.3
+SKU-4038,SnackWorks Dill Pretzels,SnackWorks,No,Snacks,Pretzels,Meridian Snacks Co,2024-08-25,300,854,1040,888.5,746.5,2.85,4.16,3552.64,4326.4,31.0,No,0,3.4,0,No,,0,26,101.5
+SKU-4039,Homestead Sour Cream Pretzels,Homestead,No,Snacks,Pretzels,Homestead Pantry,2024-04-22,250,190,207,165.5,144.0,0.76,3.91,742.9,809.37,19.9,No,0,2.0,0,No,,1,26,
+SKU-4040,Coastal Sea Salt Pretzels,Coastal,No,Snacks,Pretzels,Coastal Pantry,2020-06-12,250,212,251,222.2,196.3,0.85,3.17,672.04,795.67,16.1,No,0,1.2,10,Yes,2027-04-28,0,26,100.2
+SKU-4041,Meridian Dark Chocolate Pretzels,Meridian,No,Snacks,Pretzels,Meridian Snacks Co,2021-03-01,340,638,753,698.5,625.4,1.88,3.69,2354.22,2778.57,26.8,No,1,0.9,0,No,,0,26,93.7
+SKU-4042,Homestead Original Pretzels,Homestead,No,Snacks,Pretzels,Homestead Pantry,2025-03-26,340,282,328,280.0,262.5,0.83,3.07,865.74,1006.96,19.2,No,0,3.1,0,No,,0,26,104.5
+SKU-4043,Crunchtime Rosemary Pretzels,Crunchtime,No,Snacks,Pretzels,Crunchtime Snacks,2022-10-11,340,603,687,574.2,543.9,1.77,2.97,1790.91,2040.39,26.9,No,0,1.6,10,No,,0,26,97.7
+SKU-4044,Crunchtime Cheddar Pretzels,Crunchtime,No,Snacks,Pretzels,Crunchtime Snacks,2025-06-22,220,383,470,405.2,366.2,1.74,2.34,896.22,1099.8,29.5,No,0,1.8,15,No,,0,26,109.3
+SKU-4045,Crunchtime Caramel Pretzels,Crunchtime,No,Snacks,Pretzels,Crunchtime Snacks,2026-05-11,250,555,566,559.0,482.2,2.22,3.18,1764.9,1799.88,31.1,No,0,3.8,15,No,,0,26,101.2
+SKU-4046,Homestead Garlic Snack Bites,Homestead,No,Snacks,Bars & Bites,Homestead Pantry,2019-03-17,340,946,1079,808.2,870.0,2.78,4.99,4720.54,5384.21,33.5,No,0,2.8,0,No,,0,26,98.0
+SKU-4047,Crunchtime Jalapeno Snack Bites,Crunchtime,No,Snacks,Bars & Bites,Crunchtime Snacks,2022-01-02,180,192,213,194.2,164.8,1.07,4.49,862.08,956.37,9.6,No,0,1.3,25,No,,0,26,98.2
+SKU-4048,SnackWorks Caramel Snack Bites,SnackWorks,No,Snacks,Bars & Bites,Meridian Snacks Co,2024-06-27,340,196,184,169.0,150.6,0.58,5.99,1174.04,1102.16,15.2,No,0,1.8,0,Yes,2026-09-30,26,26,100.4
+SKU-4049,Homestead Spicy Snack Bites,Homestead,No,Snacks,Bars & Bites,Homestead Pantry,2024-09-30,340,290,323,294.2,276.8,0.85,4.49,1302.1,1450.27,15.6,No,0,3.8,0,No,,0,26,105.0
+SKU-4050,Meridian Everything Snack Bites,Meridian,No,Snacks,Bars & Bites,Meridian Snacks Co,2022-03-06,180,89,98,82.0,75.3,0.49,4.49,399.61,440.02,7.3,No,0,3.2,15,No,,26,26,96.1
+SKU-4051,Meridian Maple Snack Bites,Meridian,No,Snacks,Bars & Bites,Meridian Snacks Co,2025-02-16,180,313,175,229.8,301.8,1.74,4.49,1405.37,785.75,23.8,No,0,1.8,15,Yes,2026-09-30,0,26,97.5
+SKU-4052,FieldCrisp BBQ Snack Bites,FieldCrisp,No,Snacks,Bars & Bites,Northgate Foods,2021-12-15,340,466,503,465.8,419.1,1.37,6.49,3024.34,3264.47,32.2,No,0,2.8,0,Yes,2026-10-31,0,26,110.4
+SKU-4053,SnackWorks Ranch Snack Bites,SnackWorks,No,Snacks,Bars & Bites,Meridian Snacks Co,2025-12-12,220,230,213,227.8,207.3,1.05,3.99,917.7,849.87,24.1,No,0,1.9,10,No,,0,26,
+SKU-4054,Homestead Lime Snack Bites,Homestead,No,Snacks,Bars & Bites,Homestead Pantry,2026-10-25,250,626,542,471.8,328.3,2.5,6.99,4375.74,3788.58,26.0,No,0,3.3,15,No,,0,7,102.1
+SKU-4055,Harbor and Pine Original Soda,Harbor and Pine,Yes,Beverages,Soda,Pinecrest Beverage Co,2018-08-26,220,253,286,281.8,326.0,1.15,3.1,784.3,886.6,38.1,No,0,3.1,0,No,,0,26,95.7
+SKU-4056,Brightwater Citrus Soda,Brightwater,No,Beverages,Soda,Brightwater Drinks,2020-12-30,180,268,351,316.8,334.7,1.49,2.46,659.28,863.46,20.3,No,0,3.4,0,No,,0,26,98.5
+SKU-4057,Brightwater Berry Soda,Brightwater,No,Beverages,Soda,Brightwater Drinks,2026-07-18,340,281,361,317.8,371.6,0.83,2.34,657.54,844.74,29.5,No,0,1.6,0,No,,0,21,
+SKU-4058,Blue Harbor Cranberry Soda,Blue Harbor,No,Beverages,Soda,Blue Harbor Beverages,2025-02-12,220,535,672,605.2,719.5,2.43,3.36,1797.6,2257.92,35.1,No,0,1.9,35,No,,0,26,106.6
+SKU-4059,Pinecrest Lemon Lime Soda,Pinecrest,No,Beverages,Soda,Pinecrest Beverage Co,2024-01-12,340,447,860,626.5,609.0,1.31,3.57,1595.79,2760.6,30.3,No,0,1.6,0,No,,0,26,112.0
+SKU-4060,Harbor and Pine Blue Raspberry Soda,Harbor and Pine,Yes,Beverages,Soda,Blue Harbor Beverages,2026-08-15,300,137,132,140.0,148.9,0.46,4.0,548.0,528.0,28.0,No,0,1.8,0,No,,17,17,101.1
+SKU-4061,Pinecrest Mocha Soda,Pinecrest,No,Beverages,Soda,Pinecrest Beverage Co,2022-04-13,180,176,215,196.5,213.2,0.98,2.6,457.6,559.0,25.0,No,0,2.6,0,Yes,2027-03-28,0,26,
+SKU-4062,Pinecrest Peach Soda,Pinecrest,No,Beverages,Soda,Pinecrest Beverage Co,2026-07-19,300,428,467,433.8,500.2,1.43,2.38,1018.64,1111.46,18.9,No,0,3.8,10,No,,0,21,105.2
+SKU-4063,Pinecrest Grape Soda,Pinecrest,No,Beverages,Soda,Pinecrest Beverage Co,2025-02-02,300,800,768,967.5,1005.3,2.67,1.82,1456.0,1397.76,35.7,No,0,2.6,0,No,,0,26,101.7
+SKU-4064,Blue Harbor Apple Juice,Blue Harbor,No,Beverages,Juice,Blue Harbor Beverages,2019-04-16,180,505,214,429.8,574.5,2.81,4.99,2519.95,1067.86,32.9,No,0,3.2,0,No,,0,26,102.7
+SKU-4065,Pinecrest Ginger Juice,Pinecrest,No,Beverages,Juice,Pinecrest Beverage Co,2018-08-07,340,188,216,199.8,213.5,0.55,4.49,844.12,969.84,13.1,No,0,2.2,0,No,,13,26,
+SKU-4066,Pinecrest Grape Juice,Pinecrest,No,Beverages,Juice,Pinecrest Beverage Co,2023-03-16,340,512,651,585.5,621.2,1.51,3.99,2042.88,2597.49,26.3,No,0,2.2,15,Yes,2027-03-28,0,26,105.6
+SKU-4067,Pinecrest Mango Juice,Pinecrest,No,Beverages,Juice,Pinecrest Beverage Co,2019-03-27,180,119,64,109.0,138.0,0.66,3.49,415.31,223.36,24.6,No,0,1.3,0,No,,5,26,96.7
+SKU-4068,Brightwater Berry Juice,Brightwater,No,Beverages,Juice,Brightwater Drinks,2025-02-19,300,586,682,669.5,742.0,1.95,5.99,3510.14,4085.18,26.5,No,0,2.2,15,No,,0,26,102.5
+SKU-4069,Tidewater Tropical Juice,Tidewater,No,Beverages,Juice,Blue Harbor Beverages,2022-05-28,250,99,106,98.0,107.7,0.4,5.99,593.01,634.94,15.7,No,0,2.4,0,No,,26,26,104.7
+SKU-4070,Blue Harbor Orange Juice,Blue Harbor,No,Beverages,Juice,Blue Harbor Beverages,2020-08-12,220,86,125,245.8,208.6,0.39,4.49,386.14,561.25,6.2,No,4,1.7,72,No,,2,26,
+SKU-4071,Pinecrest Cranberry Juice,Pinecrest,No,Beverages,Juice,Pinecrest Beverage Co,2019-08-24,220,181,206,205.0,220.3,0.82,3.49,631.69,718.94,18.3,No,0,2.6,0,Yes,2027-03-28,0,26,102.5
+SKU-4072,Pinecrest Vanilla Juice,Pinecrest,No,Beverages,Juice,Pinecrest Beverage Co,2022-12-07,220,604,512,619.8,655.0,2.75,3.99,2409.96,2042.88,29.6,No,0,2.3,15,No,,0,26,
+SKU-4073,Brightwater Orange Sparkling Water,Brightwater,No,Beverages,Water,Brightwater Drinks,2025-11-12,340,121,119,126.2,143.6,0.36,6.99,845.79,831.81,25.6,No,0,2.3,55,No,,26,26,98.1
+SKU-4074,Harbor and Pine Mango Sparkling Water,Harbor and Pine,Yes,Beverages,Water,Highline Foods,2024-11-20,220,588,747,656.8,708.6,2.67,7.99,4698.12,5968.53,29.3,No,0,3.6,0,No,,0,26,98.7
+SKU-4075,Pinecrest Grape Sparkling Water,Pinecrest,No,Beverages,Water,Pinecrest Beverage Co,2022-10-12,250,158,173,170.5,180.3,0.63,4.49,709.42,776.77,23.6,No,0,2.2,0,No,,8,26,
+SKU-4076,Pinecrest Cherry Sparkling Water,Pinecrest,No,Beverages,Water,Pinecrest Beverage Co,2026-06-26,340,140,151,146.5,162.5,0.41,7.99,1118.6,1206.49,31.2,No,0,3.9,0,No,,24,24,99.5
+SKU-4077,Brightwater Mocha Sparkling Water,Brightwater,No,Beverages,Water,Brightwater Drinks,2021-05-31,180,89,98,95.5,106.9,0.49,5.99,533.11,587.02,16.2,No,0,3.3,15,No,,20,26,97.8
+SKU-4078,Blue Harbor Berry Sparkling Water,Blue Harbor,No,Beverages,Water,Blue Harbor Beverages,2022-09-30,250,103,114,102.2,115.8,0.41,4.99,513.97,568.86,13.8,No,0,1.4,15,No,,26,26,100.7
+SKU-4079,Brightwater Tropical Sparkling Water,Brightwater,No,Beverages,Water,Brightwater Drinks,2020-08-14,300,270,334,310.8,343.8,0.9,6.99,1887.3,2334.66,23.2,No,0,2.8,0,No,,0,26,99.3
+SKU-4080,Harbor and Pine Original Sparkling Water,Harbor and Pine,Yes,Beverages,Water,Pinecrest Beverage Co,2023-05-07,340,346,419,357.2,421.9,1.02,6.49,2245.54,2719.31,31.9,No,0,2.7,15,No,,0,26,109.8
+SKU-4081,Blue Harbor Cola Sparkling Water,Blue Harbor,No,Beverages,Water,Blue Harbor Beverages,2026-06-27,220,63,30,57.0,76.5,0.29,5.49,345.87,164.7,31.9,No,0,1.4,0,No,,24,24,98.2
+SKU-4082,Orchard Lane Cola Energy Drink,Orchard Lane,No,Beverages,Energy Drinks,Orchard Lane Juices,2018-04-19,340,987,1167,857.0,885.2,2.9,2.04,2013.48,2380.68,27.9,No,0,3.9,0,No,,0,26,99.4
+SKU-4083,Pinecrest Watermelon Energy Drink,Pinecrest,No,Beverages,Energy Drinks,Pinecrest Beverage Co,2025-06-26,180,87,110,98.0,92.8,0.48,3.34,290.58,367.4,25.4,No,0,2.6,15,No,,26,26,99.3
+SKU-4084,Harbor and Pine Lemon Lime Energy Drink,Harbor and Pine,Yes,Beverages,Energy Drinks,Highline Foods,2020-09-03,340,440,449,414.0,380.8,1.29,2.14,941.6,960.86,32.2,No,0,1.2,0,No,,0,26,
+SKU-4085,Summit Grape Energy Drink,Summit,No,Beverages,Energy Drinks,Highline Foods,2020-10-19,300,969,1079,1038.8,911.8,3.23,2.92,2829.48,3150.68,32.5,No,0,2.2,0,No,,0,26,90.4
+SKU-4086,Orchard Lane Cranberry Energy Drink,Orchard Lane,No,Beverages,Energy Drinks,Orchard Lane Juices,2026-10-11,340,746,637,601.0,416.9,2.19,3.33,2484.18,2121.21,12.9,No,0,2.4,0,Yes,2027-11-28,0,9,96.6
+SKU-4087,Orchard Lane Apple Energy Drink,Orchard Lane,No,Beverages,Energy Drinks,Orchard Lane Juices,2023-10-29,220,112,124,109.8,110.7,0.51,3.27,366.24,405.48,10.7,No,0,1.3,0,No,,7,26,
+SKU-4088,Orchard Lane Original Energy Drink,Orchard Lane,No,Beverages,Energy Drinks,Orchard Lane Juices,2025-08-17,220,296,463,354.8,361.8,1.35,2.65,784.4,1226.95,22.3,No,2,1.2,0,Yes,2027-11-28,0,26,98.0
+SKU-4089,Brightwater Lemon Energy Drink,Brightwater,No,Beverages,Energy Drinks,Brightwater Drinks,2026-09-03,340,241,270,247.0,210.1,0.71,2.13,513.33,575.1,22.5,No,0,2.0,0,No,,14,14,
+SKU-4090,Summit Blue Raspberry Energy Drink,Summit,No,Beverages,Energy Drinks,Highline Foods,2018-06-17,180,296,271,260.5,251.5,1.64,3.41,1009.36,924.11,32.6,No,0,2.0,0,No,,0,26,
+SKU-4091,Pinecrest Cola Sports Drink,Pinecrest,No,Beverages,Sports Drinks,Pinecrest Beverage Co,2023-11-15,250,328,409,370.0,402.0,1.31,3.85,1262.8,1574.65,22.6,No,0,1.6,15,No,,0,26,
+SKU-4092,Tidewater Watermelon Sports Drink,Tidewater,No,Beverages,Sports Drinks,Blue Harbor Beverages,2018-02-26,340,153,495,398.8,501.2,0.45,5.1,780.3,2524.5,25.3,No,5,2.2,0,No,,1,26,
+SKU-4093,Summit Vanilla Sports Drink,Summit,No,Beverages,Sports Drinks,Highline Foods,2022-02-22,300,330,385,356.5,400.5,1.1,3.07,1013.1,1181.95,30.9,No,0,1.5,0,No,,0,26,98.6
+SKU-4094,Orchard Lane Ginger Sports Drink,Orchard Lane,No,Beverages,Sports Drinks,Orchard Lane Juices,2026-09-18,180,239,308,273.5,235.8,1.33,3.42,817.38,1053.36,17.5,No,0,2.7,0,Yes,2027-11-28,0,12,
+SKU-4095,Harbor and Pine Mango Sports Drink,Harbor and Pine,Yes,Beverages,Sports Drinks,Pinecrest Beverage Co,2023-03-29,180,144,140,146.2,168.8,0.8,6.26,901.44,876.4,33.9,No,0,2.1,15,Yes,2027-03-28,0,26,104.3
+SKU-4096,Summit Berry Sports Drink,Summit,No,Beverages,Sports Drinks,Highline Foods,2025-04-21,180,134,128,134.5,184.7,0.74,4.35,582.9,556.8,20.5,No,0,2.0,10,No,,5,26,105.8
+SKU-4097,Harbor and Pine Orange Sports Drink,Harbor and Pine,Yes,Beverages,Sports Drinks,Blue Harbor Beverages,2025-08-06,340,200,97,189.8,264.2,0.59,2.94,588.0,285.18,24.1,No,0,3.4,0,No,,4,26,99.8
+SKU-4098,Summit Blue Raspberry Sports Drink,Summit,No,Beverages,Sports Drinks,Highline Foods,2023-10-27,220,309,201,296.0,359.5,1.4,3.69,1140.21,741.69,25.2,No,0,1.7,0,No,,0,26,
+SKU-4099,Highline Cranberry Sports Drink,Highline,No,Beverages,Sports Drinks,Highline Foods,2023-03-18,340,386,308,510.8,495.5,1.14,6.31,2435.66,1943.48,27.6,No,0,2.0,10,No,,0,26,97.0
+SKU-4100,Tidewater Lemon Lime Iced Tea and Coffee,Tidewater,No,Beverages,Tea & Coffee,Blue Harbor Beverages,2022-12-24,300,470,418,398.0,501.4,1.57,3.9,1833.0,1630.2,30.8,No,0,3.0,10,No,,0,26,106.7
+SKU-4101,Pinecrest Cola Iced Tea and Coffee,Pinecrest,No,Beverages,Tea & Coffee,Pinecrest Beverage Co,2025-07-18,340,442,480,452.8,493.9,1.3,2.78,1228.76,1334.4,23.4,No,0,1.4,35,No,,0,26,104.4
+SKU-4102,Pinecrest Lemon Iced Tea and Coffee,Pinecrest,No,Beverages,Tea & Coffee,Pinecrest Beverage Co,2026-10-10,300,380,491,407.0,304.9,1.27,2.93,1113.4,1438.63,29.0,No,0,2.3,25,Yes,2027-03-28,0,9,105.9
+SKU-4103,Brightwater Orange Iced Tea and Coffee,Brightwater,No,Beverages,Tea & Coffee,Brightwater Drinks,2023-06-17,250,166,189,182.5,255.2,0.66,4.79,795.14,905.31,14.4,No,0,2.7,10,No,,4,26,99.9
+SKU-4104,Highline Original Iced Tea and Coffee,Highline,No,Beverages,Tea & Coffee,Highline Foods,2026-07-01,180,298,279,286.0,313.2,1.66,3.73,1111.54,1040.67,19.0,No,0,3.8,0,No,,0,23,
+SKU-4105,Brightwater Mango Iced Tea and Coffee,Brightwater,No,Beverages,Tea & Coffee,Brightwater Drinks,2019-07-24,340,224,612,510.2,682.9,0.66,3.31,741.44,2025.72,32.3,No,5,1.9,0,No,,1,26,
+SKU-4106,Blue Harbor Ginger Iced Tea and Coffee,Blue Harbor,No,Beverages,Tea & Coffee,Blue Harbor Beverages,2026-01-28,250,686,716,686.0,728.9,2.74,4.7,3224.2,3365.2,33.8,No,0,1.5,0,No,,0,26,101.6
+SKU-4107,Harbor and Pine Berry Iced Tea and Coffee,Harbor and Pine,Yes,Beverages,Tea & Coffee,Highline Foods,2021-01-04,340,721,826,797.0,943.1,2.12,3.77,2718.17,3114.02,34.5,No,0,3.1,35,No,,0,26,97.3
+SKU-4108,Brightwater Tropical Iced Tea and Coffee,Brightwater,No,Beverages,Tea & Coffee,Brightwater Drinks,2024-04-02,340,1042,1149,1141.2,1162.8,3.06,4.41,4595.22,5067.09,31.5,No,0,3.7,0,No,,0,26,102.7
+SKU-4109,Coastal Cinnamon Cereal,Coastal,No,Breakfast,Cereal,Coastal Pantry,2020-09-24,220,80,82,81.2,83.4,0.36,4.49,359.2,368.18,13.1,No,0,2.5,0,No,,6,26,111.2
+SKU-4110,Maple and Oak Peanut Butter Cereal,Maple and Oak,No,Breakfast,Cereal,Maple and Oak Foods,2018-06-11,300,174,153,167.5,160.0,0.58,4.99,868.26,763.47,4.6,No,0,1.8,0,No,,26,26,95.1
+SKU-4111,Maple and Oak Hazelnut Cereal,Maple and Oak,No,Breakfast,Cereal,Maple and Oak Foods,2018-06-13,300,397,359,474.0,485.3,1.32,4.49,1782.53,1611.91,27.6,No,2,0.6,10,No,,0,26,108.2
+SKU-4112,Riverstone Whole Grain Cereal,Riverstone,No,Breakfast,Cereal,Riverstone Brands,2024-05-04,250,237,203,224.2,207.8,0.95,6.49,1538.13,1317.47,17.7,No,0,3.1,15,Yes,2027-01-28,0,26,99.8
+SKU-4113,Sunrise Banana Nut Cereal,Sunrise,No,Breakfast,Cereal,Sunrise Cereals,2024-12-24,180,91,167,155.5,183.8,0.51,5.99,545.09,1000.33,19.0,No,4,1.5,0,No,,1,26,104.7
+SKU-4114,Coastal Raisin Cereal,Coastal,No,Breakfast,Cereal,Coastal Pantry,2019-04-20,180,414,404,398.5,332.6,2.3,4.19,1734.66,1692.76,26.0,No,0,1.2,25,No,,0,26,101.9
+SKU-4115,Coastal Honey Oat Cereal,Coastal,No,Breakfast,Cereal,Coastal Pantry,2026-08-19,300,172,145,155.0,144.8,0.57,6.49,1116.28,941.05,25.0,No,0,2.1,0,No,,16,16,101.7
+SKU-4116,Maple and Oak Strawberry Cereal,Maple and Oak,No,Breakfast,Cereal,Maple and Oak Foods,2025-01-01,220,388,389,384.0,394.3,1.76,6.49,2518.12,2524.61,25.6,No,0,1.6,10,No,,0,26,96.1
+SKU-4117,Riverstone Coconut Cereal,Riverstone,No,Breakfast,Cereal,Riverstone Brands,2018-09-15,340,755,702,653.8,678.5,2.22,4.49,3389.95,3151.98,27.4,No,0,2.4,0,No,,0,26,
+SKU-4118,Coastal Blueberry Oatmeal,Coastal,No,Breakfast,Oatmeal,Coastal Pantry,2025-01-28,250,754,662,671.2,615.4,3.02,5.99,4516.46,3965.38,30.9,No,0,3.2,0,No,,0,26,100.7
+SKU-4119,Maple and Oak Apple Crisp Oatmeal,Maple and Oak,No,Breakfast,Oatmeal,Maple and Oak Foods,2021-02-26,340,972,925,913.5,820.5,2.86,3.99,3878.28,3690.75,21.1,No,0,1.7,0,No,,0,26,101.3
+SKU-4120,Harbor and Pine Original Oatmeal,Harbor and Pine,Yes,Breakfast,Oatmeal,Sunrise Cereals,2026-07-14,180,362,458,460.5,428.5,2.01,3.49,1263.38,1598.42,24.6,No,3,1.5,25,No,,0,21,99.1
+SKU-4121,Golden Field Hazelnut Oatmeal,Golden Field,No,Breakfast,Oatmeal,Golden Field Mills,2024-03-10,340,188,160,164.5,166.1,0.55,5.49,1032.12,878.4,13.8,No,0,4.0,0,No,,26,26,107.3
+SKU-4122,Harbor and Pine Pecan Oatmeal,Harbor and Pine,Yes,Breakfast,Oatmeal,Maple and Oak Foods,2026-10-15,220,495,541,475.8,346.0,2.25,5.99,2965.05,3240.59,34.1,No,0,2.6,0,No,,0,8,
+SKU-4123,Coastal Vanilla Oatmeal,Coastal,No,Breakfast,Oatmeal,Coastal Pantry,2026-06-27,250,399,362,372.2,346.7,1.6,4.49,1791.51,1625.38,18.0,No,0,3.2,25,No,,0,24,104.8
+SKU-4124,Coastal Banana Nut Oatmeal,Coastal,No,Breakfast,Oatmeal,Coastal Pantry,2023-05-22,340,776,716,728.5,591.8,2.28,3.99,3096.24,2856.84,26.6,No,0,2.3,25,No,,0,26,
+SKU-4125,Sunrise Almond Oatmeal,Sunrise,No,Breakfast,Oatmeal,Sunrise Cereals,2020-01-14,300,819,738,615.5,793.6,2.73,3.99,3267.81,2944.62,31.3,No,0,2.2,25,No,,0,26,
+SKU-4126,Coastal Honey Oat Oatmeal,Coastal,No,Breakfast,Oatmeal,Coastal Pantry,2022-12-05,250,218,239,217.5,198.2,0.87,3.49,760.82,834.11,25.2,No,0,1.8,55,No,,0,26,102.1
+SKU-4127,Harbor and Pine Cinnamon Granola Bars,Harbor and Pine,Yes,Breakfast,Granola Bars,Sunrise Cereals,2018-10-06,340,291,105,213.8,228.2,0.86,5.99,1743.09,628.95,21.2,No,0,2.2,0,No,,0,26,
+SKU-4128,Riverstone Vanilla Granola Bars,Riverstone,No,Breakfast,Granola Bars,Riverstone Brands,2022-11-04,250,524,250,434.8,521.2,2.1,6.3,3301.2,1575.0,30.6,No,0,3.4,0,No,,0,26,97.8
+SKU-4129,Millstone Chocolate Chip Granola Bars,Millstone,No,Breakfast,Granola Bars,Golden Field Mills,2026-09-22,300,187,186,185.5,145.7,0.62,5.99,1120.13,1114.14,15.9,No,0,3.7,0,No,,11,11,105.0
+SKU-4130,Sunrise Coconut Granola Bars,Sunrise,No,Breakfast,Granola Bars,Sunrise Cereals,2023-06-11,340,602,596,603.2,599.1,1.77,4.99,3003.98,2974.04,24.4,No,0,2.7,0,No,,0,26,101.4
+SKU-4131,Riverstone Hazelnut Granola Bars,Riverstone,No,Breakfast,Granola Bars,Riverstone Brands,2023-02-09,300,126,74,154.5,171.2,0.42,4.99,628.74,369.26,13.4,No,3,1.2,78,No,,26,26,95.7
+SKU-4132,Riverstone Pumpkin Granola Bars,Riverstone,No,Breakfast,Granola Bars,Riverstone Brands,2018-01-02,180,378,295,343.8,338.1,2.1,6.49,2453.22,1914.55,23.4,No,0,1.3,0,No,,0,26,
+SKU-4133,Harbor and Pine Strawberry Granola Bars,Harbor and Pine,Yes,Breakfast,Granola Bars,Maple and Oak Foods,2022-02-27,340,671,706,690.8,672.9,1.97,4.99,3348.29,3522.94,36.7,No,0,1.5,0,Yes,2027-06-28,0,26,105.0
+SKU-4134,Golden Field Honey Oat Granola Bars,Golden Field,No,Breakfast,Granola Bars,Golden Field Mills,2021-08-21,250,569,453,491.2,485.8,2.28,4.49,2554.81,2033.97,23.4,No,0,3.4,0,No,,0,26,100.1
+SKU-4135,Coastal Banana Nut Granola Bars,Coastal,No,Breakfast,Granola Bars,Coastal Pantry,2023-12-09,340,348,327,400.2,435.0,1.02,4.49,1562.52,1468.23,25.8,No,0,1.4,0,No,,0,26,97.2
+SKU-4136,Riverstone Banana Nut Pancake Mix,Riverstone,No,Breakfast,Pancake Mix,Riverstone Brands,2021-01-26,220,379,419,397.8,351.0,1.72,3.06,1159.74,1282.14,30.1,No,0,3.1,0,No,,0,26,92.2
+SKU-4137,Riverstone Pecan Pancake Mix,Riverstone,No,Breakfast,Pancake Mix,Riverstone Brands,2019-12-21,180,157,218,204.0,260.5,0.87,3.05,478.85,664.9,25.9,No,3,1.0,15,Yes,2027-01-28,0,26,
+SKU-4138,Riverstone Coconut Pancake Mix,Riverstone,No,Breakfast,Pancake Mix,Riverstone Brands,2023-01-01,340,180,209,213.5,193.6,0.53,4.04,727.2,844.36,20.8,No,2,0.6,0,No,,26,26,95.6
+SKU-4139,Coastal Classic Pancake Mix,Coastal,No,Breakfast,Pancake Mix,Coastal Pantry,2019-04-23,340,953,939,906.8,756.3,2.8,4.65,4431.45,4366.35,31.4,No,0,2.0,25,No,,0,26,98.1
+SKU-4140,Sunrise Cinnamon Pancake Mix,Sunrise,No,Breakfast,Pancake Mix,Sunrise Cereals,2018-02-05,250,445,1133,939.0,996.5,1.78,4.76,2118.2,5393.08,27.9,No,5,1.5,0,No,,0,26,
+SKU-4141,Riverstone Chocolate Chip Pancake Mix,Riverstone,No,Breakfast,Pancake Mix,Riverstone Brands,2024-09-14,250,424,299,382.0,353.2,1.7,3.41,1445.84,1019.59,25.5,No,0,4.0,10,No,,0,26,107.7
+SKU-4142,Sunrise Pumpkin Pancake Mix,Sunrise,No,Breakfast,Pancake Mix,Sunrise Cereals,2026-08-16,180,605,534,530.0,529.0,3.36,3.77,2280.85,2013.18,22.8,No,0,2.1,0,No,,0,17,96.3
+SKU-4143,Riverstone Blueberry Pancake Mix,Riverstone,No,Breakfast,Pancake Mix,Riverstone Brands,2018-11-15,180,346,369,365.0,284.2,1.92,4.65,1608.9,1715.85,32.9,No,1,0.9,15,Yes,2027-01-28,0,26,94.6
+SKU-4144,Maple and Oak Hazelnut Pancake Mix,Maple and Oak,No,Breakfast,Pancake Mix,Maple and Oak Foods,2026-04-13,340,1290,1140,1214.5,973.4,3.79,2.8,3612.0,3192.0,28.9,No,0,1.7,15,No,,0,26,103.8
+SKU-4145,Coastal Classic Syrup,Coastal,No,Breakfast,Syrup,Coastal Pantry,2021-08-31,250,947,765,824.0,727.9,3.79,3.99,3778.53,3052.35,28.1,No,0,3.5,0,No,,0,26,102.4
+SKU-4146,Maple and Oak Hazelnut Syrup,Maple and Oak,No,Breakfast,Syrup,Maple and Oak Foods,2024-04-05,220,188,162,170.5,140.4,0.85,4.99,938.12,808.38,17.0,No,0,1.2,55,No,,0,26,
+SKU-4147,Harbor and Pine Raisin Syrup,Harbor and Pine,Yes,Breakfast,Syrup,Riverstone Brands,2020-12-05,250,586,535,550.5,518.0,2.34,7.49,4389.14,4007.15,35.1,No,0,3.6,25,No,,0,26,94.9
+SKU-4148,Sunrise Blueberry Syrup,Sunrise,No,Breakfast,Syrup,Sunrise Cereals,2020-08-06,340,383,386,361.8,283.5,1.13,4.99,1911.17,1926.14,10.6,No,0,3.4,25,No,,0,26,106.4
+SKU-4149,Coastal Pecan Syrup,Coastal,No,Breakfast,Syrup,Coastal Pantry,2025-04-08,250,309,561,499.2,486.3,1.24,4.99,1541.91,2799.39,31.5,No,4,1.7,0,No,,0,26,102.2
+SKU-4150,Golden Field Apple Crisp Syrup,Golden Field,No,Breakfast,Syrup,Golden Field Mills,2023-05-22,340,199,169,175.8,156.8,0.59,7.99,1590.01,1350.31,15.9,No,0,3.7,72,Yes,2027-03-28,26,26,
+SKU-4151,Coastal Strawberry Syrup,Coastal,No,Breakfast,Syrup,Coastal Pantry,2021-05-17,300,189,186,189.2,154.9,0.63,5.99,1132.11,1114.14,25.4,No,0,3.1,72,No,,26,26,97.3
+SKU-4152,Harbor and Pine Peanut Butter Syrup,Harbor and Pine,Yes,Breakfast,Syrup,Maple and Oak Foods,2023-06-29,180,301,266,276.8,279.6,1.67,5.49,1652.49,1460.34,30.2,No,0,2.9,0,No,,0,26,104.4
+SKU-4153,Harbor and Pine Coconut Syrup,Harbor and Pine,Yes,Breakfast,Syrup,Riverstone Brands,2024-11-12,300,1229,1138,1121.8,1163.2,4.1,4.49,5518.21,5109.62,37.4,No,0,3.2,0,No,,0,26,101.5
+SKU-4154,Coastal Chocolate Chip Breakfast Spread,Coastal,No,Breakfast,Spreads,Coastal Pantry,2024-09-16,340,818,665,711.5,652.5,2.41,5.49,4490.82,3650.85,25.0,No,0,3.6,0,No,,0,26,106.2
+SKU-4155,Riverstone Apple Crisp Breakfast Spread,Riverstone,No,Breakfast,Spreads,Riverstone Brands,2022-07-22,180,359,338,329.0,292.7,1.99,7.49,2688.91,2531.62,27.1,No,0,3.9,25,Yes,2027-01-28,0,26,102.7
+SKU-4156,Sunrise Maple Brown Sugar Breakfast Spread,Sunrise,No,Breakfast,Spreads,Sunrise Cereals,2024-02-19,180,157,256,224.2,201.8,0.87,4.49,704.93,1149.44,31.2,No,3,1.0,10,No,,0,26,
+SKU-4157,Sunrise Pecan Breakfast Spread,Sunrise,No,Breakfast,Spreads,Sunrise Cereals,2018-02-06,180,118,90,75.8,78.2,0.66,6.99,824.82,629.1,24.3,No,0,2.2,0,No,,26,26,100.7
+SKU-4158,Maple and Oak Coconut Breakfast Spread,Maple and Oak,No,Breakfast,Spreads,Maple and Oak Foods,2019-11-15,300,188,170,165.8,150.4,0.63,4.99,938.12,848.3,7.8,No,0,1.6,15,No,,26,26,98.6
+SKU-4159,Millstone Classic Breakfast Spread,Millstone,No,Breakfast,Spreads,Golden Field Mills,2021-10-09,250,265,395,384.2,386.6,1.06,5.99,1587.35,2366.05,19.7,No,4,1.5,0,No,,0,26,
+SKU-4160,Millstone Original Breakfast Spread,Millstone,No,Breakfast,Spreads,Golden Field Mills,2022-04-25,220,575,551,564.5,505.2,2.61,6.49,3731.75,3575.99,31.3,No,0,3.8,25,No,,0,26,
+SKU-4161,Riverstone Buttermilk Breakfast Spread,Riverstone,No,Breakfast,Spreads,Riverstone Brands,2021-01-02,220,140,131,142.5,124.8,0.64,4.99,698.6,653.69,11.8,No,0,3.9,10,No,,26,26,98.7
+SKU-4162,Maple and Oak Banana Nut Breakfast Spread,Maple and Oak,No,Breakfast,Spreads,Maple and Oak Foods,2024-04-15,180,490,395,471.0,400.2,2.72,4.49,2200.1,1773.55,17.1,No,0,3.6,0,No,,0,26,
