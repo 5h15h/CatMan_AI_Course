@@ -14,7 +14,7 @@ The course follows one Monday in the life of Priya, who manages Snacks, Beverage
 
 ## Start here
 
-1. Open [Exercise 1](exercises/Exercise_01_Get_the_data_into_your_AI_assistant.pdf) and follow the steps to download the sample data and load it into your assistant.
+1. Open [Exercise 1](exercises/Exercise_01_Get_the_data_into_your_AI_assistant.pdf) and follow the steps to download the class data and load it into your assistant. All the data is in one file, [AI_class_data.zip](https://github.com/5h15h/CatMan_AI_Course/raw/main/data/AI_class_data.zip).
 2. Work through the exercises in order, because later ones use the results of earlier ones.
 3. Save your work as you go. You will need it for the director's brief in Exercise 9.
 
@@ -54,7 +54,7 @@ Each exercise has a guide with a story to read aloud, background, timings, expec
 
 ## Sample data
 
-The [data](data) folder holds ten linked tables covering 162 products and 26 weeks of sales, as CSV files and as one Excel workbook. The [data notes](data/README.md) describe each table. The company, products and figures are all invented, so the files are safe to upload to any assistant.
+The [data](data) folder holds ten linked tables covering 162 products and 26 weeks of sales, as CSV files and as one Excel workbook. `AI_class_data.zip` packs them all together. Use that file and not the green Code button, which downloads the facilitator guides as well. The [data notes](data/README.md) describe each table. The company, products and figures are all invented, so the files are safe to upload to any assistant.
 
 ## Using this with your own data
 

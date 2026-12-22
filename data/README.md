@@ -19,7 +19,7 @@ A fictional 340-store grocery chain with three categories (Snacks, Beverages, Br
 | range_submissions | 30 | Thirty new product submissions from suppliers waiting for a range decision |
 | past_decisions | 20 | Twenty range decisions made at the review on 2026-09-13, for testing a skill against past judgment |
 
-Each table is a CSV file in this folder. The workbook `merchandising_dataset_v2.xlsx` holds all ten tables, one per sheet. Licence for the data: CC0 1.0, see [LICENSE](LICENSE).
+Each table is a CSV file in this folder. The workbook `merchandising_dataset_v2.xlsx` holds all ten tables, one per sheet. `AI_class_data.zip` contains all of these files in one download. Licence for the data: CC0 1.0, see [LICENSE](LICENSE).
 
 Tables join on `sku`, `supplier_id` or `supplier`, `contract_id` and `week_ending`. In the Excel workbook each table is a sheet.
 
