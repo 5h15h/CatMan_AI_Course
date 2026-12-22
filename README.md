@@ -1,4 +1,6 @@
-# AI for category managers
+# AI for category managers: full ten-exercise version
+
+This is the longer version of the course, kept for reference. It takes about nine and a half hours. The current one-day course is on the [main page](https://github.com/5h15h/CatMan_AI_Course).
 
 A hands-on course for category managers and merchandisers who want to use an AI assistant in their daily work. You can take it with Claude, ChatGPT, Gemini or Microsoft Copilot, and you do not need to write any code.
 
@@ -14,7 +16,7 @@ The course follows one Monday in the life of Priya, who manages Snacks, Beverage
 
 ## Start here
 
-1. Open [Exercise 1](exercises/Exercise_01_Get_the_data_into_your_AI_assistant.pdf) and follow the steps to download the class data and load it into your assistant. All the data is in one file, [AI_class_data.zip](https://github.com/5h15h/CatMan_AI_Course/raw/main/data/AI_class_data.zip).
+1. Open [Exercise 1](exercises/Exercise_01_Get_the_data_into_your_AI_assistant.pdf) and follow the steps to download the class data and load it into your assistant. All the data is in one file, [AI_class_data.zip](https://github.com/5h15h/CatMan_AI_Course/raw/full-course/data/AI_class_data.zip).
 2. Work through the exercises in order, because later ones use the results of earlier ones.
 3. Save your work as you go. You will need it for the director's brief in Exercise 9.
 
