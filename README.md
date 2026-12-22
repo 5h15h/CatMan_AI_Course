@@ -60,6 +60,6 @@ The [data](data) folder holds ten linked tables covering 162 products and 26 wee
 
 The workshop uses sample files that you upload by hand. In a real implementation the assistant connects to your live data, such as sales, margin, stock and supplier systems. We can help set that up through our portfolio of startups and our Forward Deployment Engineers.
 
-## Licence
+## License
 
-The sample data is released under [CC0 1.0](data/LICENSE). That licence covers the files in the `data` folder only.
+The sample data is released under [CC0 1.0](data/LICENSE). That license covers the files in the `data` folder only.
