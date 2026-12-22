@@ -95,12 +95,13 @@ h1 small{display:block;font-weight:400;font-size:.315em;line-height:1.2;letter-s
 .side h3+p{margin-top:.5rem}.side section+section{margin-top:1.8rem;padding-top:1.8rem;border-top:1px solid var(--line)}
 .side p:last-child{margin-bottom:0}
 
-.official{border-top:1px solid var(--line);padding:clamp(2.25rem,5vw,3.5rem) 0}
+.official{background:#071730;color:#fff;padding:clamp(2.25rem,5vw,3.5rem) 0}
 .official .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:1.25rem 4rem;align-items:center}
-.official .org{font-stretch:78%;font-weight:750;font-size:clamp(1.7rem,1.3rem + 1.4vw,2.3rem);line-height:1.1;color:var(--ink);text-decoration:none;text-wrap:balance}
-.official .org:hover{color:var(--red);text-decoration:underline}
+.official .org{justify-self:start}.official .org img{display:block;width:208px;height:55px}
+.official .btn{border-color:#8fb4ff;color:#fff}.official .btn:hover{background:#fff;border-color:#fff;color:#071730}
+.official :focus-visible{outline-color:#8fb4ff}
 .official p{font-size:1.15rem;line-height:1.5}.official p:last-child{margin-bottom:0}
-footer{border-top:1px solid var(--line);padding:1.8rem 0 2.5rem;color:var(--soft)}
+footer{padding:1.8rem 0 2.5rem;color:var(--soft)}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.75rem 2rem}footer p{margin:0}
 
 @media (max-width:860px){
@@ -195,7 +196,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.75re
   </section>
   <section class="official" aria-label="Institute for Applied AI">
     <div class="wrap">
-      <a class="org" href="https://instituteforappliedai.com/">Institute for Applied AI</a>
+      <a class="org" href="https://instituteforappliedai.com/"><img src="images/institute-for-applied-ai.png" width="208" height="55" alt="Institute for Applied AI"></a>
       <div>
         <p>This course is also officially available for retailers and brands through the Institute for Applied AI.</p>
         <p><a class="btn" href="https://instituteforappliedai.com/">Visit the Institute for Applied AI</a></p>
